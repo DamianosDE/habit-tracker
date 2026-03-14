@@ -1,0 +1,285 @@
+{
+  "next_habit_id": 7,
+  "habits": [
+    {
+      "id": 1,
+      "name": "Drink Water",
+      "periodicity": "daily",
+      "created_at": "2026-02-14T23:33:15.767553"
+    },
+    {
+      "id": 2,
+      "name": "Read 10 Pages",
+      "periodicity": "daily",
+      "created_at": "2026-02-14T23:33:15.767553"
+    },
+    {
+      "id": 3,
+      "name": "Read Book",
+      "periodicity": "weekly",
+      "created_at": "2026-02-14T23:33:15.767553"
+    },
+    {
+      "id": 4,
+      "name": "Gym Session",
+      "periodicity": "weekly",
+      "created_at": "2026-02-14T23:33:15.767553"
+    },
+    {
+      "id": 5,
+      "name": "Clean Room",
+      "periodicity": "weekly",
+      "created_at": "2026-02-14T23:33:15.767553"
+    }
+  ],
+  "completions": [
+    {
+      "habit_id": 2,
+      "completed_at": "2026-02-15T18:15:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-02-16T18:00:00"
+    },
+    {
+      "habit_id": 3,
+      "completed_at": "2026-02-16T18:30:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-02-17T18:00:00"
+    },
+    {
+      "habit_id": 2,
+      "completed_at": "2026-02-17T18:15:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-02-18T18:00:00"
+    },
+    {
+      "habit_id": 3,
+      "completed_at": "2026-02-18T18:30:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-02-19T18:00:00"
+    },
+    {
+      "habit_id": 2,
+      "completed_at": "2026-02-19T18:15:00"
+    },
+    {
+      "habit_id": 3,
+      "completed_at": "2026-02-19T18:30:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-02-20T18:00:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-02-21T18:00:00"
+    },
+    {
+      "habit_id": 2,
+      "completed_at": "2026-02-21T18:15:00"
+    },
+    {
+      "habit_id": 3,
+      "completed_at": "2026-02-21T18:30:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-02-23T18:00:00"
+    },
+    {
+      "habit_id": 2,
+      "completed_at": "2026-02-23T18:15:00"
+    },
+    {
+      "habit_id": 3,
+      "completed_at": "2026-02-23T18:30:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-02-24T18:00:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-02-25T18:00:00"
+    },
+    {
+      "habit_id": 2,
+      "completed_at": "2026-02-25T18:15:00"
+    },
+    {
+      "habit_id": 3,
+      "completed_at": "2026-02-25T18:30:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-02-26T18:00:00"
+    },
+    {
+      "habit_id": 3,
+      "completed_at": "2026-02-26T18:30:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-02-27T18:00:00"
+    },
+    {
+      "habit_id": 2,
+      "completed_at": "2026-02-27T18:15:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-02-28T18:00:00"
+    },
+    {
+      "habit_id": 3,
+      "completed_at": "2026-02-28T18:30:00"
+    },
+    {
+      "habit_id": 2,
+      "completed_at": "2026-03-01T18:15:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-03-02T18:00:00"
+    },
+    {
+      "habit_id": 3,
+      "completed_at": "2026-03-02T18:30:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-03-03T18:00:00"
+    },
+    {
+      "habit_id": 2,
+      "completed_at": "2026-03-03T18:15:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-03-04T18:00:00"
+    },
+    {
+      "habit_id": 3,
+      "completed_at": "2026-03-04T18:30:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-03-05T18:00:00"
+    },
+    {
+      "habit_id": 2,
+      "completed_at": "2026-03-05T18:15:00"
+    },
+    {
+      "habit_id": 3,
+      "completed_at": "2026-03-05T18:30:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-03-06T18:00:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-03-07T18:00:00"
+    },
+    {
+      "habit_id": 2,
+      "completed_at": "2026-03-07T18:15:00"
+    },
+    {
+      "habit_id": 3,
+      "completed_at": "2026-03-07T18:30:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-03-09T18:00:00"
+    },
+    {
+      "habit_id": 2,
+      "completed_at": "2026-03-09T18:15:00"
+    },
+    {
+      "habit_id": 3,
+      "completed_at": "2026-03-09T18:30:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-03-10T18:00:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-03-11T18:00:00"
+    },
+    {
+      "habit_id": 2,
+      "completed_at": "2026-03-11T18:15:00"
+    },
+    {
+      "habit_id": 3,
+      "completed_at": "2026-03-11T18:30:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-03-12T18:00:00"
+    },
+    {
+      "habit_id": 3,
+      "completed_at": "2026-03-12T18:30:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-03-13T18:00:00"
+    },
+    {
+      "habit_id": 2,
+      "completed_at": "2026-03-13T18:15:00"
+    },
+    {
+      "habit_id": 1,
+      "completed_at": "2026-03-14T18:00:00"
+    },
+    {
+      "habit_id": 3,
+      "completed_at": "2026-03-14T18:30:00"
+    },
+    {
+      "habit_id": 4,
+      "completed_at": "2026-02-18T19:00:00"
+    },
+    {
+      "habit_id": 5,
+      "completed_at": "2026-02-18T19:00:00"
+    },
+    {
+      "habit_id": 4,
+      "completed_at": "2026-02-25T19:00:00"
+    },
+    {
+      "habit_id": 5,
+      "completed_at": "2026-02-25T19:00:00"
+    },
+    {
+      "habit_id": 4,
+      "completed_at": "2026-03-04T19:00:00"
+    },
+    {
+      "habit_id": 5,
+      "completed_at": "2026-03-04T19:00:00"
+    },
+    {
+      "habit_id": 4,
+      "completed_at": "2026-03-11T19:00:00"
+    },
+    {
+      "habit_id": 5,
+      "completed_at": "2026-03-11T19:00:00"
+    }
+  ]
+}
